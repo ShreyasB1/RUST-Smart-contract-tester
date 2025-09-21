@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 =======
 
 >>>>>>> 03c2d51 (Initial commit)
@@ -24,33 +24,6 @@ As part of my interest in cybersecurity, blockchain systems, and secure infrastr
 - 📊 Lightweight infrastructure for modular testing
 - 📁 Designed with secure coding and test-first principles
 
-## 🧪 Example Test
-
-```rust
-#[tokio::test]
-async fn test_valid_transaction() {
-    let input = ContractInput {
-        caller: "0xabc".to_string(),
-        value: 100,
-    };
-    assert!(validate_transaction(&input).is_ok());
-}
-<<<<<<< HEAD
-=======
-```
-
-## 🧠 Skills Demonstrated
-
-| Skill Category          | Description |
-|------------------------|-------------|
-| Rust Programming       | Wrote safe, modular, and async Rust code using industry tooling |
-| Cybersecurity Awareness| Simulated edge cases to catch unexpected behavior or failure states |
-| Research & Analysis    | Designed test cases based on real-world vulnerabilities in smart contracts |
-| Fuzz Testing           | Integrated fuzzing to automate detection of corner-case bugs |
-| Detail-Oriented Dev    | Created comprehensive testing coverage and clean documentation |
-| Collaboration-Ready    | Clear structure, comments, and mock environments for cross-team usability |
-
-## ⚙️ Tech Stack
 
 - Language: Rust
 - Runtime: Tokio
@@ -58,31 +31,7 @@ async fn test_valid_transaction() {
 - Serialization: Serde
 - Async/Mocks: tokio, custom modules
 
-## 📦 Getting Started
 
-```bash
-git clone https://github.com/ShreyasB1/smart-contract-tester.git
-cd smart-contract-tester
-cargo test
-```
-
-## 📁 Folder Structure
-
-```
-smart-contract-tester/
-├── src/
-│   ├── lib.rs
-├── fuzz/
-│   └── fuzz_target_1.rs
-├── tests/
-│   └── integration.rs
-├── Cargo.toml
-├── README.md
-```
-
-## ✍️ Author
-
-**Shreyas Balawatri**  
 📧 sbalawatri7@gatech.edu  
 [LinkedIn](https://www.linkedin.com/in/shreyas-balawatri-579615200) • [GitHub](https://github.com/ShreyasB1)
 >>>>>>> 03c2d51 (Initial commit)
